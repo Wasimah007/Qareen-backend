@@ -1,0 +1,280 @@
+{
+  "hadiths": [
+    {
+      "id": "bukhari-6116",
+      "collection": "Sahih al-Bukhari",
+      "number": "6116",
+      "chapter": "Good Manners and Form (Al-Adab)",
+      "narrator": "Abu Huraira (RA)",
+      "arabic": "لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ",
+      "english": "The strong man is not the one who wrestles others down, but the one who controls himself when angry.",
+      "topics": ["anger", "self-control", "character"],
+      "grade": "Sahih"
+    },
+    {
+      "id": "bukhari-8",
+      "collection": "Sahih al-Bukhari",
+      "number": "8",
+      "chapter": "Faith",
+      "narrator": "Ibn Umar (RA)",
+      "arabic": "بُنِيَ الإِسْلامُ عَلَى خَمْسٍ",
+      "english": "Islam is built upon five pillars: testimony of faith, establishing prayer, giving Zakat, Hajj, and fasting Ramadan.",
+      "topics": ["pillars", "prayer", "zakat", "hajj", "fasting", "shahadah"],
+      "grade": "Sahih"
+    },
+    {
+      "id": "muslim-1598",
+      "collection": "Sahih Muslim",
+      "number": "1598",
+      "chapter": "Transactions",
+      "narrator": "Jabir ibn Abdullah (RA)",
+      "arabic": "لَعَنَ رَسُولُ اللَّهِ صلى الله عليه وسلم آكِلَ الرِّبَا وَمُؤْكِلَهُ",
+      "english": "The Messenger of Allah ﷺ cursed the one who accepts riba, the one who pays it, the one who records it, and the two witnesses to it.",
+      "topics": ["riba", "interest", "finance", "banking"],
+      "grade": "Sahih"
+    },
+    {
+      "id": "muslim-2203",
+      "collection": "Sahih Muslim",
+      "number": "2203",
+      "chapter": "Salutations and Greetings",
+      "narrator": "Abu Huraira (RA)",
+      "arabic": "يَأْتِي أَحَدَكُمُ الشَّيْطَانُ فَيَقُولُ مَنْ خَلَقَ كَذَا وَكَذَا",
+      "english": "One of you will have the Shaytan come and say: 'Who created this? Who created that?' until he says: 'Who created your Lord?' So when this happens, say: 'I believe in Allah and His messengers,' then move away from it.",
+      "topics": ["waswasa", "doubts", "faith", "shaytan"],
+      "grade": "Sahih"
+    },
+    {
+      "id": "bukhari-5590",
+      "collection": "Sahih al-Bukhari",
+      "number": "5590",
+      "chapter": "Drinks",
+      "narrator": "Abu Malik al-Ash'ari (RA)",
+      "arabic": "لَيَكُونَنَّ مِنْ أُمَّتِي أَقْوَامٌ يَسْتَحِلُّونَ الْحِرَ وَالْحَرِيرَ وَالْخَمْرَ وَالْمَعَازِفَ",
+      "english": "From my nation there will be people who will permit fornication, silk, alcohol, and musical instruments.",
+      "topics": ["music", "instruments", "entertainment", "haram"],
+      "grade": "Sahih"
+    },
+    {
+      "id": "tirmidhi-2518",
+      "collection": "Jami' at-Tirmidhi",
+      "number": "2518",
+      "chapter": "Zuhd",
+      "narrator": "Ibn Mas'ud (RA)",
+      "arabic": "اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ وَأَتْبِعِ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا",
+      "english": "Fear Allah wherever you are, follow a bad deed with a good deed and it will wipe it out, and treat people with good character.",
+      "topics": ["taqwa", "good deeds", "character", "repentance"],
+      "grade": "Hasan"
+    },
+    {
+      "id": "bukhari-2086",
+      "collection": "Sahih al-Bukhari",
+      "number": "2086",
+      "chapter": "Sales",
+      "narrator": "Abu Sa'id al-Khudri (RA)",
+      "arabic": "لاَ تَبِيعُوا الذَّهَبَ بِالذَّهَبِ إِلاَّ مِثْلاً بِمِثْلٍ",
+      "english": "Do not sell gold for gold unless it is equivalent in weight, and do not sell silver for silver unless it is equivalent in weight.",
+      "topics": ["trade", "gold", "finance", "riba"],
+      "grade": "Sahih"
+    },
+    {
+      "id": "muslim-2564",
+      "collection": "Sahih Muslim",
+      "number": "2564",
+      "chapter": "Virtue, Good Manners and Joining of the Ties of Relationship",
+      "narrator": "Abu Sa'id al-Khudri (RA)",
+      "arabic": "مَا يُصِيبُ الْمُسْلِمَ مِنْ نَصَبٍ وَلاَ وَصَبٍ وَلاَ هَمٍّ",
+      "english": "No fatigue, illness, anxiety, sorrow, harm or sadness afflicts a Muslim, even the prick of a thorn, except that Allah expiates his sins because of it.",
+      "topics": ["hardship", "patience", "reward", "suffering", "waswasa"],
+      "grade": "Sahih"
+    },
+    {
+      "id": "riyadh-46",
+      "collection": "Riyad as-Salihin",
+      "number": "46",
+      "chapter": "Anger",
+      "narrator": "Abu Huraira (RA)",
+      "arabic": "لاَ تَغْضَبْ",
+      "english": "The Prophet ﷺ was asked for advice and he said: 'Do not get angry.' He repeated it several times: 'Do not get angry.'",
+      "topics": ["anger", "advice", "character"],
+      "grade": "Sahih"
+    },
+    {
+      "id": "abudawud-4604",
+      "collection": "Sunan Abu Dawud",
+      "number": "4604",
+      "chapter": "Sunnah",
+      "narrator": "Irbad ibn Sariyah (RA)",
+      "arabic": "عَلَيْكُمْ بِسُنَّتِي وَسُنَّةِ الْخُلَفَاءِ الرَّاشِدِينَ",
+      "english": "Hold fast to my Sunnah and the sunnah of the rightly-guided caliphs after me.",
+      "topics": ["sunnah", "innovation", "bidah", "guidance"],
+      "grade": "Hasan Sahih"
+    }
+  ],
+  "quran": [
+    {
+      "surah": "Al-Imran",
+      "surah_number": 3,
+      "ayah": 134,
+      "reference": "3:134",
+      "arabic": "وَالْكَاظِمِينَ الْغَيْظَ وَالْعَافِينَ عَنِ النَّاسِ وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ",
+      "english": "Those who restrain anger and pardon people — and Allah loves the doers of good.",
+      "topics": ["anger", "forgiveness", "character", "patience"]
+    },
+    {
+      "surah": "Al-Baqarah",
+      "surah_number": 2,
+      "ayah": 275,
+      "reference": "2:275",
+      "arabic": "وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا",
+      "english": "Allah has permitted trade and forbidden interest.",
+      "topics": ["riba", "interest", "trade", "finance"]
+    },
+    {
+      "surah": "Al-Baqarah",
+      "surah_number": 2,
+      "ayah": 43,
+      "reference": "2:43",
+      "arabic": "وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ وَارْكَعُوا مَعَ الرَّاكِعِينَ",
+      "english": "Establish prayer and give Zakah, and bow with those who bow.",
+      "topics": ["prayer", "salah", "zakat", "worship"]
+    },
+    {
+      "surah": "Ar-Ra'd",
+      "surah_number": 13,
+      "ayah": 28,
+      "reference": "13:28",
+      "arabic": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+      "english": "Verily, in the remembrance of Allah do hearts find rest.",
+      "topics": ["dhikr", "peace", "heart", "remembrance", "waswasa", "anxiety"]
+    },
+    {
+      "surah": "Luqman",
+      "surah_number": 31,
+      "ayah": 6,
+      "reference": "31:6",
+      "arabic": "وَمِنَ النَّاسِ مَن يَشْتَرِي لَهْوَ الْحَدِيثِ لِيُضِلَّ عَن سَبِيلِ اللَّهِ",
+      "english": "And of the people is he who buys the amusement of speech to mislead from the way of Allah.",
+      "topics": ["music", "entertainment", "heedlessness", "distraction"]
+    },
+    {
+      "surah": "Al-Inshirah",
+      "surah_number": 94,
+      "ayah": "5-6",
+      "reference": "94:5-6",
+      "arabic": "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا",
+      "english": "For indeed, with hardship will be ease. Indeed, with hardship will be ease.",
+      "topics": ["ease", "hardship", "hope", "patience", "waswasa", "anxiety"]
+    },
+    {
+      "surah": "Al-Hujurat",
+      "surah_number": 49,
+      "ayah": 12,
+      "reference": "49:12",
+      "arabic": "يَا أَيُّهَا الَّذِينَ آمَنُوا اجْتَنِبُوا كَثِيرًا مِّنَ الظَّنِّ",
+      "english": "O you who have believed, avoid much negative assumption. Indeed, some assumption is sin.",
+      "topics": ["suspicion", "backbiting", "social", "ethics", "gossip"]
+    },
+    {
+      "surah": "Al-Isra",
+      "surah_number": 17,
+      "ayah": 32,
+      "reference": "17:32",
+      "arabic": "وَلَا تَقْرَبُوا الزِّنَا إِنَّهُ كَانَ فَاحِشَةً وَسَاءَ سَبِيلًا",
+      "english": "And do not approach unlawful sexual intercourse. Indeed, it is an immorality and is an evil way.",
+      "topics": ["adultery", "zina", "forbidden", "marriage"]
+    },
+    {
+      "surah": "Al-Maidah",
+      "surah_number": 5,
+      "ayah": 90,
+      "reference": "5:90",
+      "arabic": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالْأَنصَابُ وَالْأَزْلَامُ رِجْسٌ",
+      "english": "O you who have believed, indeed, intoxicants, gambling, sacrificing on stone altars, and divining arrows are but defilement from the work of Satan, so avoid it.",
+      "topics": ["alcohol", "gambling", "intoxicants", "haram"]
+    },
+    {
+      "surah": "Al-Baqarah",
+      "surah_number": 2,
+      "ayah": 255,
+      "reference": "2:255",
+      "arabic": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ",
+      "english": "Allah — there is no deity except Him, the Ever-Living, the Sustainer of existence. (Ayat al-Kursi)",
+      "topics": ["protection", "dhikr", "waswasa", "faith", "tawhid"]
+    }
+  ],
+  "fiqh_principles": [
+    {
+      "arabic": "الْيَقِينُ لَا يَزُولُ بِالشَّكِّ",
+      "transliteration": "Al-yaqeen la yazulu bil-shakk",
+      "english": "Certainty is not removed by doubt.",
+      "application": "waswasa",
+      "explanation": "Used to counter OCD-like religious doubts. If you were certain you performed wudu, doubt about it later does not break your wudu."
+    },
+    {
+      "arabic": "الْمَشَقَّةُ تَجْلِبُ التَّيْسِيرَ",
+      "transliteration": "Al-mashaqqa tajlib al-tayseer",
+      "english": "Hardship brings ease.",
+      "application": "hardship",
+      "explanation": "When something becomes genuinely difficult, Islam provides concessions (rukhsa)."
+    },
+    {
+      "arabic": "الضَّرُورَاتُ تُبِيحُ الْمَحْظُورَاتِ",
+      "transliteration": "Ad-daruraat tubeeh al-mahdhuraat",
+      "english": "Necessities permit prohibitions.",
+      "application": "emergency",
+      "explanation": "What is normally forbidden may be permitted under genuine necessity (e.g., eating pork when starving)."
+    },
+    {
+      "arabic": "الْأُمُورُ بِمَقَاصِدِهَا",
+      "transliteration": "Al-umoor bi-maqasidiha",
+      "english": "Matters are judged by their intentions.",
+      "application": "intention",
+      "explanation": "The ruling on an action depends heavily on the intention behind it."
+    },
+    {
+      "arabic": "لَا ضَرَرَ وَلَا ضِرَارَ",
+      "transliteration": "La darara wa la diraar",
+      "english": "No harm shall be inflicted or reciprocated.",
+      "application": "harm",
+      "explanation": "One of the five fundamental objectives of Islamic law is protection from harm."
+    }
+  ],
+  "dhikr_list": [
+    {
+      "arabic": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+      "transliteration": "A'udhu billahi min ash-shaytanir rajim",
+      "english": "I seek refuge in Allah from the accursed Shaytan",
+      "purpose": "waswasa",
+      "count": 3
+    },
+    {
+      "arabic": "لَا إِلَهَ إِلَّا اللَّهُ",
+      "transliteration": "La ilaha illallah",
+      "english": "There is no god but Allah",
+      "purpose": "tawhid",
+      "count": 100
+    },
+    {
+      "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+      "transliteration": "Subhanallahi wa bihamdihi",
+      "english": "Glory be to Allah and praise Him",
+      "purpose": "general",
+      "count": 100
+    },
+    {
+      "arabic": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ",
+      "transliteration": "Allahumma salli 'ala Muhammad",
+      "english": "O Allah, send blessings upon Muhammad",
+      "purpose": "salawat",
+      "count": 10
+    },
+    {
+      "arabic": "رَبِّ اشْرَحْ لِي صَدْرِي",
+      "transliteration": "Rabbi ishrah li sadri",
+      "english": "My Lord, expand for me my chest (with ease)",
+      "purpose": "anxiety",
+      "count": 7
+    }
+  ]
+}
